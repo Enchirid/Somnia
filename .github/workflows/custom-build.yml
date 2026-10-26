@@ -1,4 +1,4 @@
-name: Build Local CloudStream Plugins
+name: Build Somnia Custom Providers
 
 concurrency:
   group: custom-plugin-build
@@ -70,18 +70,18 @@ jobs:
                   value = plugin.get(key)
                   if value:
                       plugin[key] = value.replace(
-                          "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/builds/",
-                          "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/"
+                          "https://raw.githubusercontent.com/Enchirid/Somnia/builds/",
+                          "https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/"
                       )
           path.write_text(json.dumps(plugins, indent=2) + "\n")
           PY
           cat > repo.json <<'EOF'
           {
-            "name": "Adam Knight Custom Providers",
-            "description": "Custom CloudStream providers maintained inside the Adam Knight Mega Repo",
+            "name": "Somnia Custom Providers",
+            "description": "Custom CloudStream providers maintained inside the Somnia Repository",
             "manifestVersion": 1,
             "pluginLists": [
-              "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/plugins.json"
+              "https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/plugins.json"
             ]
           }
           EOF
@@ -102,25 +102,25 @@ jobs:
           count = len(plugins)
           readme = [
               '<p align="center">',
-              '  <img src="https://raw.githubusercontent.com/admknight/CloudstreamExtensions/refs/heads/master/assets/icon.png" alt="Adam Knight Custom CloudStream Providers" width="160">',
+              '  <img src="https://raw.githubusercontent.com/Enchirid/Somnia/refs/heads/master/assets/icon.png" alt="Somnia Custom Providers" width="160">',
               '</p>',
               '',
-              '<h1 align="center">Adam Knight Custom CloudStream Providers</h1>',
+              '<h1 align="center">Somnia Custom Providers</h1>',
               '',
               '<p align="center">',
-              '  <a href="https://github.com/admknight/CloudstreamExtensions/actions/workflows/custom-build.yml">',
-              '    <img src="https://github.com/admknight/CloudstreamExtensions/actions/workflows/custom-build.yml/badge.svg?branch=master" alt="Custom Provider Build">',
+              '  <a href="https://github.com/Enchirid/Somnia/actions/workflows/custom-build.yml">',
+              '    <img src="https://github.com/Enchirid/Somnia/actions/workflows/custom-build.yml/badge.svg?branch=master" alt="Custom Provider Build">',
               '  </a>',
-              '  <a href="https://github.com/admknight/CloudstreamExtensions/actions/workflows/health.yml">',
-              '    <img src="https://github.com/admknight/CloudstreamExtensions/actions/workflows/health.yml/badge.svg?branch=master" alt="Provider Health">',
+              '  <a href="https://github.com/Enchirid/Somnia/actions/workflows/health.yml">',
+              '    <img src="https://github.com/Enchirid/Somnia/actions/workflows/health.yml/badge.svg?branch=master" alt="Provider Health">',
               '  </a>',
               f'  <img src="https://img.shields.io/badge/custom%20plugins-{count}-2ea44f?style=flat-square" alt="{count} custom plugins">',
-              '  <a href="https://github.com/admknight/CloudstreamExtensions/stargazers">',
-              '    <img src="https://img.shields.io/github/stars/admknight/CloudstreamExtensions?style=flat-square" alt="GitHub stars">',
+              '  <a href="https://github.com/Enchirid/Somnia/stargazers">',
+              '    <img src="https://img.shields.io/github/stars/Enchirid/Somnia?style=flat-square" alt="GitHub stars">',
               '  </a>',
               '</p>',
               '',
-              'This branch contains the **compiled custom CloudStream extensions** maintained as part of the Adam Knight Mega Repo. '
+              'This branch contains the **compiled custom CloudStream extensions** maintained as part of the Somnia Repository. '
               'It is generated automatically from source modules on the `master` branch; files here should not be edited manually.',
               '',
               '## Install',
@@ -129,11 +129,11 @@ jobs:
               '',
               'In CloudStream: **Settings → Extensions → Add Repository** and enter:',
               '',
-              '    admknight',
+              '    https://raw.githubusercontent.com/Enchirid/Somnia/master/repo.json',
               '',
               '### Custom providers feed only',
               '',
-              '    https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/repo.json',
+              '    https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/repo.json',
               '',
               '## Custom providers',
               '',
@@ -163,7 +163,7 @@ jobs:
               'This project is an extension index/build project and does not host video or media content. '
               'Package availability and website health checks do not guarantee that every third-party provider feature will work at runtime.',
               '',
-              '*Maintained by Adam Knight*',
+              '*Maintained by Somnia*',
               '',
           ]
           Path("README.md").write_text("\n".join(readme))
