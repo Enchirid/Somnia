@@ -1,7 +1,7 @@
 {
-  "maintainer": "Adam Knight",
-  "shortcode": "admknight",
-  "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
+  "maintainer": "Somnia",
+  "shortcode": "somnia",
+  "repositoryUrl": "https://github.com/Enchirid/Somnia",
   "sources": [
     {
       "id": "local-pinned-recovery",
