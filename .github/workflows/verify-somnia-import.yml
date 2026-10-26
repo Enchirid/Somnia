@@ -1,0 +1,67 @@
+name: Verify Somnia imported source and complete catalog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-somnia-import.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.repository == 'Enchirid/Somnia'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          path: source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: builds
+          path: published
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: health-history
+          path: health
+          persist-credentials: false
+      - name: Check Python source syntax
+        run: python3 -m compileall -q source/tools
+      - name: Validate catalog identities and repository URLs
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path("source")
+          catalog = Path("published")
+          source_config = json.loads((root/"sources.json").read_text())
+          source_repo = json.loads((root/"repo.json").read_text())
+          built_repo = json.loads((catalog/"repo.json").read_text())
+          plugins = json.loads((catalog/"plugins.json").read_text())
+          provenance = json.loads((catalog/"provenance.json").read_text())
+          reports = json.loads((catalog/"merge-report.json").read_text())
+          identity = lambda x: str(x.get("internalName") or x.get("name") or "").strip().casefold()
+          keys = [identity(x) for x in plugins]
+          assert len(plugins) >= 547, "Imported full catalog lost entries"
+          assert all(keys) and len(set(keys)) == len(keys), "Missing or duplicate plugin identity"
+          assert len(provenance) == len(plugins), "Provenance/catalog count mismatch"
+          assert len(source_config["sources"]) >= 36, "Missing original upstream source entries"
+          assert source_config["maintainer"] == "Somnia"
+          expected = "https://raw.githubusercontent.com/Enchirid/Somnia/refs/heads/builds/plugins.json"
+          assert source_repo["pluginLists"] == [expected]
+          assert built_repo["pluginLists"] == [expected]
+          assert source_repo["name"] == built_repo["name"] == "Somnia Repository"
+          assert Path("health/history.json").is_file(), "Health snapshot missing"
+          assert (root/"tools/merge_upstreams.py").exists()
+          print(f"VALIDATED: {len(plugins)} plugins, {len(source_config['sources'])} source feeds, original provenance retained")
+          PY
+      - name: Summarize without publishing changes
+        run: |
+          echo "Somnia imported catalog and source checks passed. No production publication was performed." >> "$GITHUB_STEP_SUMMARY"
