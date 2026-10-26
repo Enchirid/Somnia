@@ -442,40 +442,40 @@ def failed_table(failed_plugins):
 def build_readme(report, plugin_rows):
     lines = [
         '<p align="center">',
-        '  <img src="https://raw.githubusercontent.com/admknight/CloudstreamExtensions/refs/heads/master/assets/icon.png" alt="Adam Knight Mega Repo" width="180">',
+        '<strong>Somnia Repository</strong>',
         '</p>',
         "",
-        '<h1 align="center">Adam Knight Mega Repo — CloudStream Extensions & Plugins</h1>',
+        '<h1 align="center">Somnia Repository — CloudStream Extensions & Plugins</h1>',
         "",
         '<p align="center">',
-        '  <a href="https://github.com/admknight/CloudstreamExtensions/actions/workflows/build.yml">',
-        '    <img src="https://github.com/admknight/CloudstreamExtensions/actions/workflows/build.yml/badge.svg?branch=master&amp;event=push&amp;v=20261004-2" alt="Update Aggregated Repository">',
+        '  <a href="https://github.com/Enchirid/Somnia/actions/workflows/build.yml">',
+        '    <img src="https://github.com/Enchirid/Somnia/actions/workflows/build.yml/badge.svg?branch=master&amp;event=push&amp;v=20261004-2" alt="Update Aggregated Repository">',
         '  </a>',
-        '  <a href="https://github.com/admknight/CloudstreamExtensions/actions/workflows/health.yml">',
-        '    <img src="https://github.com/admknight/CloudstreamExtensions/actions/workflows/health.yml/badge.svg?branch=master" alt="Custom Provider Health">',
+        '  <a href="https://github.com/Enchirid/Somnia/actions/workflows/health.yml">',
+        '    <img src="https://github.com/Enchirid/Somnia/actions/workflows/health.yml/badge.svg?branch=master" alt="Custom Provider Health">',
         '  </a>',
         f'  <img src="https://img.shields.io/badge/plugins-{report["uniquePlugins"]}-2ea44f?style=flat-square" alt="{report["uniquePlugins"]} plugins">',
         f'  <img src="https://img.shields.io/badge/sources-{report["sourceHealth"]["ok"]}-blue?style=flat-square" alt="{report["sourceHealth"]["ok"]} active sources">',
         f'  <img src="https://img.shields.io/badge/package%20failures-{report["packageHealth"]["failed"]}-{"brightgreen" if report["packageHealth"]["failed"] == 0 else "red"}?style=flat-square" alt="{report["packageHealth"]["failed"]} package failures">',
-        '  <a href="https://github.com/admknight/CloudstreamExtensions/stargazers">',
-        '    <img src="https://img.shields.io/github/stars/admknight/CloudstreamExtensions?style=flat-square" alt="GitHub stars">',
+        '  <a href="https://github.com/Enchirid/Somnia/stargazers">',
+        '    <img src="https://img.shields.io/github/stars/Enchirid/Somnia?style=flat-square" alt="GitHub stars">',
         '  </a>',
-        '  <a href="https://github.com/admknight/CloudstreamExtensions/forks">',
-        '    <img src="https://img.shields.io/github/forks/admknight/CloudstreamExtensions?style=flat-square" alt="GitHub forks">',
+        '  <a href="https://github.com/Enchirid/Somnia/forks">',
+        '    <img src="https://img.shields.io/github/forks/Enchirid/Somnia?style=flat-square" alt="GitHub forks">',
         '  </a>',
-        '  <a href="https://github.com/admknight/CloudstreamExtensions/releases/latest">',
-        '    <img src="https://img.shields.io/github/v/release/admknight/CloudstreamExtensions?display_name=tag&style=flat-square" alt="Latest release">',
+        '  <a href="https://github.com/Enchirid/Somnia/releases/latest">',
+        '    <img src="https://img.shields.io/github/v/release/Enchirid/Somnia?display_name=tag&style=flat-square" alt="Latest release">',
         '  </a>',
         '</p>',
         "",
         f'<p align="center">A dynamic CloudStream extensions and plugins repository maintained by <strong>{MAINTAINER}</strong>.</p>',
         "",
-        "Adam Knight Mega Repo is a searchable, automatically updated **CloudStream plugin repository** that aggregates published CloudStream extensions into one installer-friendly catalog. "
+        "Somnia Repository is a searchable, automatically updated **CloudStream plugin repository** that aggregates published CloudStream extensions into one installer-friendly catalog. "
         "It is intended for users looking for CloudStream plugins, extension repositories, anime/movie/TV providers, live TV tools, games, and multilingual sources in a single maintained repo.",
         "",
         "The catalog is rebuilt from multiple published CloudStream repositories, deduplicated, package-checked, runtime-monitored for custom providers, and only then published.",
         "",
-        "> 🎉 **Stable milestone:** [Adam Knight Mega Repo v1.0.0](https://github.com/admknight/CloudstreamExtensions/releases/tag/v1.0.0) establishes the first production-ready baseline for the automated Mega Repo.",
+        "> 🎉 **Stable milestone:** [Somnia Repository v1.0.0](https://github.com/admknight/CloudstreamExtensions/releases/tag/v1.0.0) establishes the first production-ready baseline for the automated Mega Repo.",
         "",
         "## Choose the right MegaRepo tool",
         "",
@@ -516,7 +516,7 @@ def build_readme(report, plugin_rows):
         "",
         "### Raw URL fallback",
         "",
-        "    https://raw.githubusercontent.com/admknight/CloudstreamExtensions/refs/heads/master/repo.json",
+        "    https://raw.githubusercontent.com/Enchirid/Somnia/refs/heads/master/repo.json",
         "",
         "This shortcode and manifest load the **entire published catalog**, not a personal subset. For a selected-only repository, use the [Personal Repository Builder](https://adam-cloudstream-bundles.badass-insane.workers.dev/).",
         "",
@@ -605,7 +605,7 @@ def build_readme(report, plugin_rows):
         "## 🧰 Repository architecture",
         "",
         "This is an aggregator, not a source-code fork. Published CloudStream package URLs are consumed from upstream indexes; "
-        "the installer-facing catalog is branded as maintained by Adam Knight, while original provenance is retained separately for maintenance and attribution.",
+        "the installer-facing catalog is branded as maintained by Somnia, while original provenance is retained separately for maintenance and attribution.",
         "",
         "## ⚖️ Disclaimer",
         "",
@@ -1134,12 +1134,11 @@ def main():
     }
 
     repo_json = {
-        "name": "Adam Knight Mega Repo",
-        "description": "Dynamic CloudStream mega repository maintained by Adam Knight",
-        "iconUrl": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/refs/heads/master/assets/icon.png",
+        "name": "Somnia Repository",
+        "description": "Somnia extension catalog maintained by Somnia",
         "manifestVersion": 1,
         "pluginLists": [
-            "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/refs/heads/builds/plugins.json"
+            "https://raw.githubusercontent.com/Enchirid/Somnia/refs/heads/builds/plugins.json"
         ],
     }
 
