@@ -5,9 +5,9 @@
   "sources": [
     {
       "id": "local-pinned-recovery",
-      "name": "MegaRepo Verified Immutable Recovery",
-      "repo": "https://github.com/admknight/CloudstreamExtensions",
-      "index": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/local_verified_plugins.json",
+      "name": "Somnia Verified Immutable Recovery",
+      "repo": "https://github.com/Enchirid/Somnia",
+      "index": "https://raw.githubusercontent.com/Enchirid/Somnia/master/local_verified_plugins.json",
       "localFile": "local_verified_plugins.json",
       "priority": 0,
       "include": [
@@ -378,9 +378,9 @@
     },
     {
       "id": "manual-recovery",
-      "name": "Adam Knight Curated Recovery",
-      "repo": "https://github.com/admknight/CloudstreamExtensions",
-      "index": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/recovery_plugins.json",
+      "name": "Somnia Curated Recovery",
+      "repo": "https://github.com/Enchirid/Somnia",
+      "index": "https://raw.githubusercontent.com/Enchirid/Somnia/master/recovery_plugins.json",
       "priority": 90,
       "include": [
         "OnlineMoviesHinditProvider"
@@ -388,9 +388,9 @@
     },
     {
       "id": "adam-custom",
-      "name": "Adam Knight Custom Providers",
-      "repo": "https://github.com/admknight/CloudstreamExtensions",
-      "index": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/plugins.json",
+      "name": "Somnia Custom Providers",
+      "repo": "https://github.com/Enchirid/Somnia",
+      "index": "https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/plugins.json",
       "priority": 1
     },
     {
