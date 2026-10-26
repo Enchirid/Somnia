@@ -1,14 +1,22 @@
-# Somnia Repository — Migration Staging
+# Somnia Repository
 
-This independent repository is being prepared from Adam Knight's CloudstreamExtensions with permission from the upstream developers, as represented by the repository owner.
+The initial migration from Adam Knight's extension aggregator has been staged in this independently owned repository, using permission arranged by the owner.
 
-**Status:** migration staging. The `main` branch is a one-time bootstrap/control branch; it does not yet publish a Somnia extension catalog. Do not add the repository URL to the Somnia Android app until the `builds` branch and manifest have been validated.
+**Imported and verified via GitHub file reads:**
+- Original complete source and Git history on [`upstream-master`](https://github.com/Enchirid/Somnia/tree/upstream-master)
+- Adapted Somnia code on [`master`](https://github.com/Enchirid/Somnia/tree/master)
+- Published [`builds` catalog](https://github.com/Enchirid/Somnia/tree/builds): **547 entries** and their original integrity/provenance metadata
+- Provider history snapshot on `health-history`
+- Repository-owned [`repo.json`](https://raw.githubusercontent.com/Enchirid/Somnia/master/repo.json)
 
-- `master`: imported upstream source, later adapted for Somnia
-- `upstream-master`: unmodified reference history and baseline
-- `builds`: imported published full plugin catalog, with preserved original binary URLs and integrity metadata
-- `health-history`: imported provider health evidence, when available
+**Start here:** [Somnia source README](https://github.com/Enchirid/Somnia/blob/master/README.md) and [migration status](https://github.com/Enchirid/Somnia/blob/master/SOMNIA_MIGRATION_STATUS.md).
 
-The original upstream is https://github.com/admknight/CloudstreamExtensions. Existing contributor notices and third-party package attribution must be maintained wherever required.
+The GitHub Actions [read-only verification](https://github.com/Enchirid/Somnia/actions/workflows/verify-somnia-import.yml) is configured. Its run result has not been independently verified through the connected GitHub API.
 
-No Supabase integration is used or authorized in this repository.
+## Enable scheduled automation after verification
+
+The default branch is still `main`, which keeps the imported publication workflows dormant.
+
+After the verification job passes and the workflows have been reviewed, set **Settings → General → Default branch → `master`**. This will allow the imported scheduled GitHub Actions on `master` to operate. Confirm the first guarded catalog publish before depending on automatic updates.
+
+No Supabase connection or modification was made. The original code is retained on `upstream-master` for attribution and comparison.
