@@ -36,7 +36,7 @@ CATEGORY_ICONS = dict(CATEGORY_META)
 def fetch_json(url):
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "AdamKnight-CloudStream-Aggregator/3.0"},
+        headers={"User-Agent": "Somnia-Extension-Aggregator/1.0"},
     )
     with urllib.request.urlopen(req, timeout=45) as response:
         return json.load(response)
@@ -48,7 +48,7 @@ def fetch_source_plugins(source):
     if local_file is None:
         return fetch_json(source["index"])
     allowed_url = (
-        "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/"
+        "https://raw.githubusercontent.com/Enchirid/Somnia/"
         "master/local_verified_plugins.json"
     )
     if (
