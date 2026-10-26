@@ -1,4 +1,4 @@
-rootProject.name = "CloudstreamPlugins"
+rootProject.name = "SomniaExtensions"
 
 val disabled = listOf<String>()
 
