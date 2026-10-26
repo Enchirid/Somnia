@@ -1,44 +1,53 @@
-# Somnia Repository — Initial migration checkpoint
+# Somnia Repository — migration and recovery status
 
 **Repository:** https://github.com/Enchirid/Somnia  
-**Permission context:** the owner states Adam Knight's developers authorized the separate copy and adaptation.  
-**Execution:** GitHub only; no Supabase service or credentials have been accessed or changed.
+**Status:** source/catalog migration complete at the Git-data level; CI execution and Android runtime acceptance **NOT yet verified**.  
+**Independence:** separate public GitHub repository (not GitHub fork); source origin and third-party attribution preserved under permission represented by the Somnia owner.
 
-## Source and branch state
+## Imported branches
 
-- `upstream-master` — original source and history, baseline commit `a49a0de83ec304b4ced7e27e710b5d8d9b8a8ded` (reference, unchanged).
-- `master` — complete imported automation and custom-extension source, plus Somnia-specific configuration, documentation and manifest generator updates.
-- `builds` — copy of the original published catalog's nine root files. `plugins.json` and `provenance.json` remain byte-identical to the imported snapshot. The manifest and README were rebranded for Somnia.
-- `health-history` — eight provider-health and source-quality evidence files copied from the upstream health branch.
-- `main` — staging bootstrap and a read-only verification workflow; **currently the GitHub default branch**.
+- `upstream-master`: original Adam Knight `master` commit `a49a0de83ec304b4ced7e27e710b5d8d9b8a8ded`, unchanged Git history
+- `master`: adapted Somnia source, automated catalog and custom provider scripts, verification safeguards
+- `builds`: published **547 entries**, all unique, including original byte-identical `plugins.json` and `provenance.json`; Somnia-branded `repo.json`
+- `health-history`: imported original provider health and quality reports
+- `custom-builds-upstream`: byte-identical 18-file custom-build tree from upstream
+- `custom-builds`: **18 files**, including **15 unchanged compiled .cs3/.jar assets**; Somnia-branded README and manifests, six custom-provider URLs changed to point to the byte-identical Somnia-hosted artifacts
+- `main`: still the default staging branch. Read-only verification and smoke-test workflow definitions reside here.
 
-## Verified integration facts
+## Published manifest URLs
 
-- 547 imported plugin records; all 547 `internalName`/name identities unique.
-- 36 active and 2 inactive source records retained.
-- `master/repo.json` and `builds/repo.json` identify **Somnia Repository** and point to this repo's published `builds/plugins.json`.
-- The public raw manifest URL resolved through the GitHub connector:
-  `https://raw.githubusercontent.com/Enchirid/Somnia/master/repo.json`
-- Original third-party binary URLs, plugin identities, and verification metadata are deliberately unchanged. This is a self-hosted **catalog index** and automation source, not a mirror of every third-party compiled binary.
-- The source generator `tools/merge_upstreams.py` now generates Somnia-branded `repo.json` metadata and uses Somnia's published catalog URL. Its security-anchored original pinned recovery source has not been blindly rewritten.
-- The inherited guarded publication and integrity tooling remains present. The health workflow repo condition and build-history target were updated to `Enchirid/Somnia`.
+Full extension catalog:
+`https://raw.githubusercontent.com/Enchirid/Somnia/master/repo.json`
 
-## Verification and activation gates (NOT YET COMPLETED)
+Six separately compiled custom providers:
+`https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/repo.json`
 
-1. Visit **Actions** and confirm **Verify Somnia imported source and complete catalog** completes successfully. Its work is read-only. The connector does not currently expose a workflow-run listing, so its successful execution could not be independently confirmed here.
-2. Inspect the imported workflow code and GitHub Actions permissions before permitting automatic writes. Existing upstream workflows may depend on original service-specific history, tags, secrets or ancillary branches.
-3. Only after checks pass, change the repository's default branch from `main` to `master` in GitHub Settings. Scheduled `master` workflows only become active on the default branch.
-4. Manually run/observe the **Update Aggregated Repository** workflow and confirm that it passes the integrity gates and publishes new `builds` artifacts without deleting previously verified plugins.
-5. Independently audit the `custom-build.yml` pipeline: it still contains some upstream-specific branding and references to the `custom-builds` branch. Do not assume that custom binary rebuilding is ready simply because the full published catalog was copied.
-6. Confirm the Somnia Android app can add the raw manifest and install permitted sample extensions. Do not bulk install 547 unreviewed packages.
+The main catalog still uses original third-party package download URLs and SHA-256 hashes. Somnia does not claim to own these extensions.
 
-## Known constraints
+## Somnia-specific source changes
 
-- This migration is a separate GitHub repository, **not a GitHub fork**.
-- It preserves original project and contributor history in `upstream-master` and retains required third-party attributions.
-- A full catalog is not equivalent to owning all original extension source code.
-- Imported package URLs still depend on upstream package hosting; these must not be changed until alternative binaries are independently verified.
-- Somnia's `shortcode` config says `somnia`, but a global shortcode alias has not been registered; **use the full manifest URL**.
-- Automation code is present; full workflow runs, scheduled publication, runtime health checks, and end-to-end Android installation have not yet been verified.
+- GitHub-hosted `sources.json` indexes for `local-pinned-recovery`, `manual-recovery`, and `adam-custom`; stable source IDs preserved for existing security approvals
+- Strict local-file allowlist in `tools/merge_upstreams.py` changed to the exact Somnia-owned pinned-recovery location, without loosening immutable-binary validation
+- `build.gradle.kts` local repository fallback updated to Somnia
+- Custom-provider and full-catalog manifest generators now emit Somnia URLs, not Adam Knight's
+- Generated README eliminates unregistered shortcode claims and upstream-only companion service links
+- Original compiled binaries and third-party plugin identity/hash fields are not rewritten
 
-**Release readiness:** initial migration staged and catalog accessible; automated production activation pending.
+## Fail-closed publication gate
+
+Write-capable workflows now require the GitHub Actions repository variable
+`SOMNIA_ENABLE_PUBLICATION = true`. This variable is **not set**. Do **not** set it until verification passes.
+
+This gate protects the main aggregator, custom builds, health-history writer, scheduled backstop, issue sync, integrity issue resolution, and manual release process. A legacy one-time branch cleanup action also retains its original-repository-only condition and cannot execute on Somnia.
+
+## Unverified / outstanding
+
+1. **GitHub Actions are not launching:** GitHub API still lists only the original failed importer run, despite web-editor commits, enabled workflows and manual dispatch attempts. The failed importer reported a GitHub App token without workflow-writing permission; that does **not** by itself prove the reason newer workflows have zero runs.
+2. **Actions Policies / Policy insights:** owner must inspect the repository administrative pages. Current connected GitHub tool does not expose these settings or a workflow-dispatch action. If no restriction is found, contact GitHub Support with the no-run evidence.
+3. **Run read-only verification:** `.github/workflows/verify-somnia-import.yml` on `main` checks original source syntax, 547-entry catalog, 36 configured feeds, manifest URLs, health snapshot, six custom packages, byte sizes and SHA-256.
+4. **Verify guarded aggregator in staging:** do not authorize production writes until read-only verification and scheduled behavior are observed.
+5. **Confirm Android end-to-end behavior:** add Somnia manifest, load packages, install a permitted sample extension, and verify content/playback separately. Static reachability is not a guarantee of provider uptime.
+6. **Enable live publishing deliberately:** only after all tests pass, change default branch from `main` to `master`; separately set the opt-in publication variable to `true` with understanding that scheduled workflows will then be allowed to write.
+7. **Runtime regression and 1:1 parity:** scheduled pipeline and custom plugin compilation have not yet passed on Somnia. They remain unverified until GitHub Actions runs successfully.
+
+**No Supabase work was performed.** Somnia's future app update checker remains deferred.
