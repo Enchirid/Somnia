@@ -265,7 +265,7 @@ jobs:
           run_id = os.environ.get("GITHUB_RUN_ID", "")
           sha = os.environ.get("GITHUB_SHA", "")[:8]
           row = (
-              f"| {report['generatedAt']} | [{run_id}](https://github.com/admknight/CloudstreamExtensions/actions/runs/{run_id}) "
+              f"| {report['generatedAt']} | [{run_id}](https://github.com/Enchirid/Somnia/actions/runs/{run_id}) "
               f"| {sha} | {report['uniquePlugins']} | {report['sourceHealth']['ok']} "
               f"| {report['packageHealth']['failed']} | {report['changes']['added']} "
               f"| {report['changes']['updated']} | {report['changes']['removed']} | Published |"
