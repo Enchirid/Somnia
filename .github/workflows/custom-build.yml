@@ -18,6 +18,7 @@ on:
 
 jobs:
   build:
+    if: vars.SOMNIA_ENABLE_PUBLICATION == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: write
