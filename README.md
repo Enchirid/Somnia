@@ -20,3 +20,4 @@ The default branch is still `main`, which keeps the imported publication workflo
 After the verification job passes and the workflows have been reviewed, set **Settings → General → Default branch → `master`**. This will allow the imported scheduled GitHub Actions on `master` to operate. Confirm the first guarded catalog publish before depending on automatic updates.
 
 No Supabase connection or modification was made. The original code is retained on `upstream-master` for attribution and comparison.
+Verification trigger
