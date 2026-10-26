@@ -37,7 +37,7 @@ subprojects {
     apply(plugin = "com.lagradost.cloudstream3.gradle")
 
     cloudstream {
-        setRepo(System.getenv("GITHUB_REPOSITORY") ?: "admknight/CloudstreamExtensions")
+        setRepo(System.getenv("GITHUB_REPOSITORY") ?: "Enchirid/Somnia")
     }
 
     android {
