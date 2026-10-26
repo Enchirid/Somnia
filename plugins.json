@@ -19,7 +19,7 @@
     "internalName": "Cinedoze",
     "jarUrl": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/Cinedoze.jar",
     "description": "Cinedoze catalogue, search and metadata for the current CineDoze domain.",
-    "url": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/Cinedoze.cs3",
+    "url": "https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/Cinedoze.cs3",
     "name": "Cinedoze",
     "jarHash": "sha256-399eb05b247296144e0880f22cdf45edb1f59f16739a2e428b40797aad77bf41"
   },
@@ -43,7 +43,7 @@
     "internalName": "Cinemaluxe",
     "jarUrl": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/Cinemaluxe.jar",
     "description": "Cinemaluxe catalogue, search and metadata for the current CinemaLux domain. Playback is limited to directly exposed supported public embeds.",
-    "url": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/Cinemaluxe.cs3",
+    "url": "https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/Cinemaluxe.cs3",
     "name": "Cinemaluxe",
     "jarHash": "sha256-a8898c81bfc3d0be749fc62cde6df51f3c263db902f7252913e135416d0a7ee6"
   },
@@ -67,7 +67,7 @@
     "internalName": "CinevezProvider",
     "jarUrl": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/CinevezProvider.jar",
     "description": "Cinevez catalogue: browse, search and metadata. Playback is limited to supported authorized embeds.",
-    "url": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/CinevezProvider.cs3",
+    "url": "https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/CinevezProvider.cs3",
     "name": "CinevezProvider",
     "jarHash": "sha256-f8e4c8e63c5402eeb0761780729c87c1bf11e1bcb09d0addde4ba6e5397185a2"
   },
@@ -91,7 +91,7 @@
     "internalName": "Full4Movies",
     "jarUrl": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/Full4Movies.jar",
     "description": "Full4Movies catalogue, search and metadata for the current FullMoviesMX domain.",
-    "url": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/Full4Movies.cs3",
+    "url": "https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/Full4Movies.cs3",
     "name": "Full4Movies",
     "jarHash": "sha256-5038547d5702f4a6149432a631d659eeb8950b0f514f41e96eb945bf7823f4a1"
   },
@@ -115,7 +115,7 @@
     "internalName": "India4Movies",
     "jarUrl": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/India4Movies.jar",
     "description": "India4Movies catalogue, search and metadata for the current India4Movies frontend.",
-    "url": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/India4Movies.cs3",
+    "url": "https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/India4Movies.cs3",
     "name": "India4Movies",
     "jarHash": "sha256-b9a94bd6d728ed3794b757e7989f0cfab9d941b9db49bc0b0dbdf03a0c9dc08f"
   },
@@ -139,7 +139,7 @@
     "internalName": "World4uFree",
     "jarUrl": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/World4uFree.jar",
     "description": "World4uFree catalogue, search and metadata for the current Worldfree4u domain. Playback is limited to directly exposed supported public embeds.",
-    "url": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/World4uFree.cs3",
+    "url": "https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/World4uFree.cs3",
     "name": "World4uFree",
     "jarHash": "sha256-b785a154a8682048c27cba3159ea3502f9d918ce951f49dc521695e892b5e56d"
   }
