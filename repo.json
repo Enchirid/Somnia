@@ -1,0 +1,8 @@
+{
+  "name": "Adam Knight Custom Providers",
+  "description": "Custom CloudStream providers maintained inside the Adam Knight Mega Repo",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/plugins.json"
+  ]
+}
