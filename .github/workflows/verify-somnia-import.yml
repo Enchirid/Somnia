@@ -3,8 +3,6 @@ name: Verify Somnia imported source and complete catalog
 on:
   push:
     branches: [main]
-    paths:
-      - '.github/workflows/verify-somnia-import.yml'
   workflow_dispatch:
 
 permissions:
