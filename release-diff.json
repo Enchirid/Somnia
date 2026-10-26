@@ -1,0 +1,58 @@
+{
+  "generatedAt": "2026-10-15 17:04:17 UTC",
+  "candidateStatus": "READY - GUARDED, NO DEFERRED UPDATES",
+  "catalog": {
+    "plugins": 547,
+    "healthySources": 36,
+    "failedSources": 0,
+    "reachablePackages": 554,
+    "packageFailures": 0
+  },
+  "changes": {
+    "added": 0,
+    "updated": 1,
+    "unchanged": 546,
+    "removed": 0
+  },
+  "changeDetails": {
+    "added": [],
+    "recovered": [],
+    "updated": [
+      {
+        "plugin": "DeporTVProvider",
+        "name": "DeporTVProvider",
+        "version": 33,
+        "sourceId": "storm-redblacker8",
+        "sourceName": "Storm-ext Fork by redblacker8",
+        "category": "Live",
+        "fromVersion": 32,
+        "toVersion": 33,
+        "fromSourceId": "storm-redblacker8",
+        "fromSource": "Storm-ext Fork by redblacker8",
+        "toSourceId": "storm-redblacker8",
+        "toSource": "Storm-ext Fork by redblacker8"
+      }
+    ],
+    "removed": []
+  },
+  "sourceChanges": {
+    "added": [],
+    "removed": [],
+    "healthChanged": []
+  },
+  "customProviderChanges": [],
+  "integrityHealth": {
+    "candidateChecked": 554,
+    "candidateAccepted": 429,
+    "immutableOldRetained": 118,
+    "pinnedPreviousRecovered": 118,
+    "unverifiedPreviousCarried": 0,
+    "quarantinedNotInProposal": 0,
+    "changedOrFailedCandidates": 125,
+    "sizeOnlyLegacyCandidateAccepted": 0,
+    "previewPolicy": "compatibility",
+    "releaseEligibleWithWarnings": false
+  },
+  "releaseAuthorized": false,
+  "releaseEligible": true
+}
