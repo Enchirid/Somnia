@@ -30,7 +30,7 @@ jobs:
         run: python3 -m unittest discover -s tests -p test_guarded_schedule_backstop.py -v
 
   backstop:
-    if: ${{ github.event_name == 'schedule' }}
+    if: ${{ vars.SOMNIA_ENABLE_PUBLICATION == 'true' && github.event_name == 'schedule' }}
     runs-on: ubuntu-latest
     timeout-minutes: 6
     permissions:
