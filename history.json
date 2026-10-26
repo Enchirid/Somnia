@@ -1,0 +1,2325 @@
+{
+  "version": 1,
+  "updatedAt": "2026-10-26 06:42:59 UTC",
+  "snapshots": [
+    {
+      "generatedAt": "2026-10-06 02:39:46 UTC",
+      "summary": {
+        "ok": 6,
+        "restricted": 0,
+        "failed": 1
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.baby",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Cinevood",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevood.net",
+          "finalUrl": "https://cinevood.net",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go5.india4movies.net/",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-06 03:04:45 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.baby",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go5.india4movies.net/",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-06 03:05:06 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.baby",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go5.india4movies.net/",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-06 07:52:58 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.baby",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go5.india4movies.net/",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-07 07:31:43 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.baby",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go5.india4movies.net/",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-08 07:48:26 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.baby",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go5.india4movies.net/",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-09 07:45:10 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.beauty/",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": ""
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-09 22:03:11 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 2,
+        "hostChanged": 2,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.beauty/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.beauty"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.blog"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-09 22:06:27 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 2,
+        "hostChanged": 2,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.beauty/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.beauty"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.blog"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-10 07:31:51 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 2,
+        "hostChanged": 2,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.beauty/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.beauty"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.blog"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-11 07:36:57 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 2,
+        "hostChanged": 2,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.beauty/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.beauty"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.blog"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-12 07:45:03 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 2,
+        "hostChanged": 2,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.beauty/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.beauty"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.blog"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-13 08:07:25 UTC",
+      "summary": {
+        "ok": 4,
+        "restricted": 1,
+        "failed": 1,
+        "redirected": 2,
+        "hostChanged": 2,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.beauty/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.beauty"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "restricted",
+          "httpStatus": 403,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "HTTP 403: Forbidden",
+          "outcome": "http_restricted",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.blog"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-14 06:29:33 UTC",
+      "summary": {
+        "ok": 4,
+        "restricted": 1,
+        "failed": 1,
+        "redirected": 2,
+        "hostChanged": 2,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.beauty/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.beauty"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "restricted",
+          "httpStatus": 403,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "HTTP 403: Forbidden",
+          "outcome": "http_restricted",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.blog",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.blog"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-15 06:12:50 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 3,
+        "hostChanged": 3,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.beauty/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.beauty"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-16 06:09:17 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 3,
+        "hostChanged": 3,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 2,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.beauty/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.beauty"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-17 05:54:19 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 3,
+        "hostChanged": 3,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.beauty/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.beauty"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-18 06:22:13 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 3,
+        "hostChanged": 3,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.bar/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.bar"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-19 06:33:12 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 3,
+        "hostChanged": 3,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.bar/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.bar"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-20 06:20:19 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 3,
+        "hostChanged": 3,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.bar/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.bar"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go6.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go6.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-21 06:20:03 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 3,
+        "hostChanged": 3,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.bar/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.bar"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go7.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go7.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-22 06:23:41 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 3,
+        "hostChanged": 3,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://cinemalux.bar/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "cinemalux.bar"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go7.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go7.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-23 06:17:43 UTC",
+      "summary": {
+        "ok": 5,
+        "restricted": 0,
+        "failed": 1,
+        "redirected": 3,
+        "hostChanged": 3,
+        "dnsErrors": 1,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://v1.cinemalux.tattoo/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "v1.cinemalux.tattoo"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go8.india4movies.net/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go8.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-24 06:13:32 UTC",
+      "summary": {
+        "ok": 4,
+        "restricted": 0,
+        "failed": 2,
+        "redirected": 2,
+        "hostChanged": 2,
+        "dnsErrors": 2,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://v1.cinemalux.tattoo/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "v1.cinemalux.tattoo"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go3.india4movies.net",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go3.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-25 06:32:51 UTC",
+      "summary": {
+        "ok": 4,
+        "restricted": 0,
+        "failed": 2,
+        "redirected": 2,
+        "hostChanged": 2,
+        "dnsErrors": 2,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://v1.cinemalux.tattoo/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "v1.cinemalux.tattoo"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go3.india4movies.net",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go3.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-10-26 06:42:59 UTC",
+      "summary": {
+        "ok": 4,
+        "restricted": 0,
+        "failed": 2,
+        "redirected": 2,
+        "hostChanged": 2,
+        "dnsErrors": 2,
+        "timeouts": 0
+      },
+      "providers": [
+        {
+          "module": "Cinedoze",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinedoze.tv",
+          "finalUrl": "https://cinedoze.tv",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinedoze.tv",
+          "finalHost": "cinedoze.tv"
+        },
+        {
+          "module": "Cinemaluxe",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinemalux.baby",
+          "finalUrl": "https://v1.cinemalux.tattoo/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "cinemalux.baby",
+          "finalHost": "v1.cinemalux.tattoo"
+        },
+        {
+          "module": "CinevezProvider",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://cinevez.buzz",
+          "finalUrl": "https://cinevez.buzz",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "cinevez.buzz",
+          "finalHost": "cinevez.buzz"
+        },
+        {
+          "module": "Full4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://fullmoviesmx.com",
+          "finalUrl": "https://fullmoviesmx.com",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "fullmoviesmx.com",
+          "finalHost": "fullmoviesmx.com"
+        },
+        {
+          "module": "India4Movies",
+          "state": "fail",
+          "httpStatus": null,
+          "configuredUrl": "https://go3.india4movies.net",
+          "finalUrl": "https://go3.india4movies.net",
+          "attempts": 3,
+          "error": "[Errno -2] Name or service not known",
+          "outcome": "dns_error",
+          "redirected": false,
+          "hostChanged": false,
+          "configuredHost": "go3.india4movies.net",
+          "finalHost": "go3.india4movies.net"
+        },
+        {
+          "module": "World4uFree",
+          "state": "ok",
+          "httpStatus": 200,
+          "configuredUrl": "https://worldfree4u.blog",
+          "finalUrl": "https://worldfree4u.forum/",
+          "attempts": 1,
+          "error": "",
+          "outcome": "ok",
+          "redirected": true,
+          "hostChanged": true,
+          "configuredHost": "worldfree4u.blog",
+          "finalHost": "worldfree4u.forum"
+        }
+      ]
+    }
+  ]
+}

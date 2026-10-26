@@ -1,0 +1,11 @@
+{
+  "generatedFromPublishedReportAt": "2026-10-15 17:04:17 UTC",
+  "publishedPluginCount": 547,
+  "legacyWithoutSha256Count": 0,
+  "affectedSourceCount": 0,
+  "readOnly": true,
+  "releaseAuthorized": false,
+  "groups": [],
+  "entries": [],
+  "nextStep": "Find the original repository's immutable commit, verify each package's committed manifest, version, bytes and digest, and use scoped reviewed approvals only after independent evidence. Never trust a checksum derived solely from the current mutable URL."
+}
