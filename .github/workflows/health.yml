@@ -85,7 +85,7 @@ jobs:
 
   health:
     needs: tests
-    if: github.repository == 'admknight/CloudstreamExtensions' && (github.event_name == 'schedule' || (github.event_name != 'pull_request' && github.ref == 'refs/heads/master'))
+    if: github.repository == 'Enchirid/Somnia' && (github.event_name == 'schedule' || (github.event_name != 'pull_request' && github.ref == 'refs/heads/master'))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
