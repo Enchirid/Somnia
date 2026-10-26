@@ -29,6 +29,36 @@ jobs:
           ref: health-history
           path: health
           persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: custom-builds
+          path: custom
+          persist-credentials: false
+      - name: Verify every Somnia custom package size and SHA-256
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+          base = Path("custom")
+          manifest = json.loads((base / "repo.json").read_text())
+          catalog = json.loads((base / "plugins.json").read_text())
+          assert manifest["name"] == "Somnia Custom Providers"
+          assert manifest["pluginLists"] == ["https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/plugins.json"]
+          assert len(catalog) == 6, "Unexpected custom extension count"
+          ids = set()
+          for plugin in catalog:
+              name = plugin.get("internalName") or plugin.get("name")
+              assert name not in ids and name
+              ids.add(name)
+              url = plugin["url"]
+              assert url.startswith("https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/")
+              filename = url.rsplit("/", 1)[-1]
+              data = (base / filename).read_bytes()
+              assert len(data) == plugin["fileSize"], filename
+              assert "sha256-" + hashlib.sha256(data).hexdigest() == plugin["fileHash"], filename
+          print(f"Verified {len(catalog)} self-hosted custom packages against their SHA-256 hashes")
+          PY
       - name: Check Python source syntax
         run: python3 -m compileall -q source/tools
       - name: Validate catalog identities and repository URLs
