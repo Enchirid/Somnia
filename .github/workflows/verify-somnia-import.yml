@@ -60,6 +60,7 @@ jobs:
           assert (root/"tools/merge_upstreams.py").exists()
           print(f"VALIDATED: {len(plugins)} plugins, {len(source_config['sources'])} source feeds, original provenance retained")
           PY
+          # Registered through GitHub web editor
       - name: Summarize without publishing changes
         run: |
           echo "Somnia imported catalog and source checks passed. No production publication was performed." >> "$GITHUB_STEP_SUMMARY"
