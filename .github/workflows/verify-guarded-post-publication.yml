@@ -84,7 +84,7 @@ jobs:
 
   resolve:
     needs: verify
-    if: ${{ needs.verify.result == 'success' }}
+    if: ${{ vars.SOMNIA_ENABLE_PUBLICATION == 'true' && needs.verify.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
