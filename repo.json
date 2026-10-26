@@ -1,8 +1,8 @@
 {
-  "name": "Adam Knight Custom Providers",
-  "description": "Custom CloudStream providers maintained inside the Adam Knight Mega Repo",
+  "name": "Somnia Custom Providers",
+  "description": "Somnia-maintained custom extension packages; adapted with permission and original package provenance retained.",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/plugins.json"
+    "https://raw.githubusercontent.com/Enchirid/Somnia/custom-builds/plugins.json"
   ]
 }
