@@ -1,0 +1,59 @@
+name: One-time Somnia upstream history and catalog import
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-somnia.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: somnia-one-time-source-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.repository == 'Enchirid/Somnia'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Import full source history and published catalog without executing upstream scripts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --no-tags --filter=blob:none https://github.com/admknight/CloudstreamExtensions.git upstream
+          cd upstream
+          git fetch --quiet origin '+refs/heads/builds:refs/remotes/origin/builds'
+          if git ls-remote --exit-code --heads origin health-history >/dev/null 2>&1; then
+            git fetch --quiet origin '+refs/heads/health-history:refs/remotes/origin/health-history'
+          fi
+          target="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for branch in master builds; do
+            remote_sha="$(git rev-parse "refs/remotes/origin/${branch}")"
+            if git ls-remote --exit-code --heads "$target" "$branch" >/dev/null 2>&1; then
+              current_sha="$(git ls-remote --heads "$target" "$branch" | cut -f1)"
+              test "$current_sha" = "$remote_sha" || {
+                echo "Ref ${branch} already exists at a different commit; leaving it untouched."
+                exit 1
+              }
+              echo "Already imported: ${branch} ${remote_sha}"
+            else
+              git push --quiet "$target" "${remote_sha}:refs/heads/${branch}"
+              echo "Imported: ${branch} ${remote_sha}"
+            fi
+          done
+          if ! git ls-remote --exit-code --heads "$target" upstream-master >/dev/null 2>&1; then
+            git push --quiet "$target" "refs/remotes/origin/master:refs/heads/upstream-master"
+          fi
+          if git rev-parse --verify refs/remotes/origin/health-history >/dev/null 2>&1; then
+            if ! git ls-remote --exit-code --heads "$target" health-history >/dev/null 2>&1; then
+              git push --quiet "$target" "refs/remotes/origin/health-history:refs/heads/health-history"
+            fi
+          fi
+          echo "Master, full published catalog, and upstream reference imported safely." >> "$GITHUB_STEP_SUMMARY"
+          echo "The main branch is intentionally unchanged. Nothing is published to Somnia Android yet." >> "$GITHUB_STEP_SUMMARY"
